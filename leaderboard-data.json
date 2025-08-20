@@ -1,0 +1,74 @@
+{
+  "team1": {
+    "name": "Avengers",
+    "members": {
+      "alice": {
+        "name": "Ray",
+        "img": "https://i.ibb.co/BVtxR11P/Ray.png",
+        "score": 0
+      },
+      "bob": {
+        "name": "Brian C.",
+        "img": "https://i.ibb.co/93h7hRYT/brian.png",
+        "score": 0
+      },
+      "player1755698085899": {
+        "name": "Kyuil",
+        "img": "https://i.ibb.co/6cXL74py/kyuil.png",
+        "score": 0
+      },
+      "player1755698110419": {
+        "name": "Raj",
+        "img": "https://i.ibb.co/6RSd8G33/raj.png",
+        "score": 0
+      },
+      "player1755698147750": {
+        "name": "Alex",
+        "img": "https://i.ibb.co/ccvzVnHt/alex.png",
+        "score": 0
+      },
+      "player1755698183471": {
+        "name": "Michael",
+        "img": "https://i.ibb.co/xtm9hbJJ/michael.png",
+        "score": 0
+      }
+    },
+    "img": "https://i.ibb.co/pYbwNFM/avengers.png"
+  },
+  "team2": {
+    "name": "Jedi Council",
+    "members": {
+      "charlie": {
+        "name": "Taryn",
+        "img": "https://i.ibb.co/1JssvQsS/taryn.png",
+        "score": 0
+      },
+      "dana": {
+        "name": "George",
+        "img": "https://i.ibb.co/JwhmsywH/george.png",
+        "score": 0
+      },
+      "player1755626297459": {
+        "name": "Dan",
+        "img": "https://i.ibb.co/JYtc4gZ/dan.png",
+        "score": 0
+      },
+      "player1755698356694": {
+        "name": "Tianna",
+        "img": "https://i.ibb.co/4wZZsNx3/Tianna.png",
+        "score": 0
+      },
+      "player1755698390800": {
+        "name": "Steve",
+        "img": "https://i.ibb.co/Q7jcdNZv/steve.png",
+        "score": 0
+      },
+      "player1755698728242": {
+        "name": "Dave",
+        "img": "https://i.ibb.co/qMsx9ZZs/dave.png",
+        "score": 0
+      }
+    },
+    "img": "https://i.ibb.co/W4ScVppB/jedi-council.png"
+  }
+}
